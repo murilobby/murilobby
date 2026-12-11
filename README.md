@@ -1,10 +1,10 @@
 # Murilo Lobo
 
-Science and Technology undergraduate at UFRN (Natal, Brazil), already on the Computer Engineering track, which I will continue in the program's second cycle. Currently focused on C++ and computer vision.
+Science and Technology undergraduate at UFRN (Natal, Brazil), already on the Computer Engineering track, which I will continue in the program's second cycle. Currently focused on computer vision on embedded hardware (NVIDIA Jetson).
 
 ## Research
 
-- **Undergraduate research (PIBIC)** at the LAR lab, UFRN, advised by Prof. Helton Maia: real-time pose estimation on an NVIDIA Jetson Orin Nano, comparing video pipelines (OpenCV, GStreamer and DeepStream 7.1) with YOLO11n-pose in PyTorch and TensorRT. The code is not public.
+- **Undergraduate research (PIBIC)** at the LAR lab, UFRN, advised by Prof. Helton Maia: real-time pose estimation on an NVIDIA Jetson Orin Nano, comparing video pipelines (OpenCV, GStreamer and DeepStream 7.1) with YOLO11n-pose in PyTorch and TensorRT. The public part of the code is in **[jetson-pose-pipelines](https://github.com/murilobby/jetson-pose-pipelines)**: with a 30 FPS camera, DeepStream delivers keypoints 55 ms after capture using 0.28 CPU cores, against 215 ms for the OpenCV + PyTorch starting point.
 
 ## Projects
 
@@ -22,11 +22,11 @@ Science and Technology undergraduate at UFRN (Natal, Brazil), already on the Com
 
 # Em português
 
-Graduando em Ciências e Tecnologia na UFRN (Natal, RN), já na ênfase em Engenharia de Computação, que vou cursar no segundo ciclo. Foco atual em C++ e visão computacional.
+Graduando em Ciências e Tecnologia na UFRN (Natal, RN), já na ênfase em Engenharia de Computação, que vou cursar no segundo ciclo. Foco atual em visão computacional em hardware embarcado (NVIDIA Jetson).
 
 ## Pesquisa
 
-- **Iniciação científica (PIBIC)** no laboratório LAR da UFRN, com orientação do prof. Helton Maia: estimativa de pose em tempo real numa NVIDIA Jetson Orin Nano, comparando pipelines de vídeo (OpenCV, GStreamer e DeepStream 7.1) com YOLO11n-pose em PyTorch e TensorRT. O código não é público.
+- **Iniciação científica (PIBIC)** no laboratório LAR da UFRN, com orientação do prof. Helton Maia: estimativa de pose em tempo real numa NVIDIA Jetson Orin Nano, comparando pipelines de vídeo (OpenCV, GStreamer e DeepStream 7.1) com YOLO11n-pose em PyTorch e TensorRT. A parte pública do código está em **[jetson-pose-pipelines](https://github.com/murilobby/jetson-pose-pipelines)**: com a câmera a 30 FPS, o DeepStream entrega os keypoints 55 ms depois da captura usando 0,28 núcleo de CPU, contra 215 ms do ponto de partida com OpenCV e PyTorch.
 
 ## Projetos
 
